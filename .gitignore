@@ -1,0 +1,11 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+server/data/*.db
+server/.env
+client/dist/
+*.log
+.env
+.env.local
+Discord Bot/
+Discord Bot/

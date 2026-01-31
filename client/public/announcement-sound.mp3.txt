@@ -1,0 +1,21 @@
+HINWEIS: Sound-Datei für Ankündigungen muss hinzugefügt werden
+===================================================================
+
+Bitte eine MP3-Datei mit dem Namen "announcement-sound.mp3" in diesen Ordner kopieren:
+client/public/announcement-sound.mp3
+
+Empfohlene Sounds:
+- Kurzer Benachrichtigungston (0.5-1.5 Sekunden)
+- Notification/Message Sound
+- Ding/Bell Sound
+- Softer als der Pager-Sound
+
+Kostenlose Quellen:
+- https://freesound.org/
+- https://mixkit.co/free-sound-effects/
+- https://pixabay.com/sound-effects/
+
+Tipp: Der Sound sollte freundlicher/sanfter sein als der Pager-Sound,
+da Ankündigungen weniger dringend sind.
+
+Nach dem Hinzufügen der Datei kann diese Textdatei gelöscht werden.
